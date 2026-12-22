@@ -55,7 +55,6 @@ Setup-AnyDesk-Unattended.cmd --nopause --skip-password --skip-autologon --skip-v
 ## Datoteke v repozitoriju
 
 - [`Setup-AnyDesk-Unattended.cmd`](Setup-AnyDesk-Unattended.cmd) — glavna *one-click* hibridna batch + PowerShell skripta
-- [`NAVODILA.md`](NAVODILA.md) — podrobna navodila za nastavitev, varnost (2FA, ACL) in preverjanje delovanja
 - [`.gitignore`](.gitignore) — izključi prenesene `.exe` / `.zip` / `.log` datoteke
 - [`LICENSE`](LICENSE) — MIT licenca
 
